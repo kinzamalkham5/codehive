@@ -1,0 +1,104 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding-top: 72px;
+  padding-bottom: 90px;
+}
+.hero h1 {
+  font-size: 3.4rem;
+  line-height: 1.08;
+  margin: 20px 0 22px;
+}
+.accent { color: var(--amber); }
+.hero-sub {
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.6;
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 44px;
+}
+.hero-stats {
+  display: flex;
+  gap: 36px;
+}
+.hero-stats div { display: flex; flex-direction: column; }
+.hero-stats strong { font-family: var(--font-display); font-size: 1.4rem; color: var(--text); }
+.hero-stats span { color: var(--muted-dim); font-size: 0.78rem; }
+
+.hero-editor {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
+}
+.editor-chrome {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--panel-2);
+  border-bottom: 1px solid var(--line);
+}
+.dot { width: 9px; height: 9px; border-radius: 50%; }
+.dot.red { background: #F87171; }
+.dot.yellow { background: #FBBF24; }
+.dot.green { background: #4ADE80; }
+.editor-tab { margin-left: 12px; font-size: 0.75rem; color: var(--muted); }
+.editor-body {
+  padding: 28px;
+  min-height: 220px;
+  font-size: 0.95rem;
+  color: var(--mint);
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.cursor {
+  display: inline-block;
+  animation: blink 1s step-end infinite;
+  color: var(--amber);
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+.category-strip {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 60px;
+}
+.cat-chip {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  transition: all 0.15s;
+}
+.cat-chip:hover { border-color: var(--amber); color: var(--amber); }
+
+.featured { padding-bottom: 100px; }
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 28px;
+}
+.section-head h2 { font-size: 1.6rem; }
+.see-all { color: var(--amber); font-size: 0.9rem; }
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.4rem; }
+  .page-grid { grid-template-columns: 1fr; }
+}

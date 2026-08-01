@@ -1,0 +1,55 @@
+.browse { padding: 56px 32px 100px; }
+.browse-head { margin-bottom: 32px; }
+.browse-head h1 { font-size: 2rem; margin-bottom: 8px; }
+.browse-head p { color: var(--muted); font-size: 0.9rem; }
+.browse-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+.search-input {
+  flex: 1;
+  min-width: 220px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+}
+.browse-controls select {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+.tier-toggle {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.tier-toggle button {
+  background: var(--panel);
+  border: none;
+  color: var(--muted);
+  padding: 12px 18px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.tier-toggle button.active {
+  background: var(--amber);
+  color: #1A1300;
+}
+.empty { color: var(--muted); padding: 60px 0; text-align: center; }
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 900px) {
+  .page-grid { grid-template-columns: 1fr; }
+}

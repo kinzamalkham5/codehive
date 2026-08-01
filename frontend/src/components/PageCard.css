@@ -1,0 +1,87 @@
+.page-card {
+  display: block;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.page-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--muted-dim);
+  box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.6);
+}
+.card-chrome {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--panel-2);
+  border-bottom: 1px solid var(--line);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.dot.red { background: #F87171; }
+.dot.yellow { background: #FBBF24; }
+.dot.green { background: #4ADE80; }
+.chrome-tabs {
+  display: flex;
+  gap: 10px;
+  margin-left: 10px;
+  font-size: 0.68rem;
+  color: var(--muted-dim);
+}
+.chrome-tab.active { color: var(--amber); }
+.card-preview {
+  position: relative;
+  height: 170px;
+  background: #fff;
+  overflow: hidden;
+}
+.card-preview iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.lock-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 15, 23, 0.55);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lock-icon { font-size: 1.6rem; }
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+.card-meta h3 {
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+.cat {
+  color: var(--muted-dim);
+  font-size: 0.72rem;
+}
+.price-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.price-badge.free {
+  color: var(--mint);
+  background: rgba(74, 222, 128, 0.1);
+}
+.price-badge.premium {
+  color: var(--amber);
+  background: rgba(245, 166, 35, 0.1);
+}
